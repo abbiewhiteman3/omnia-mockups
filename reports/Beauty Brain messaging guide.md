@@ -4,19 +4,21 @@ Beauty Brain should present itself as **"a marketing app and booking software in
 
 ## The one-page message card everyone uses
 
-This card is the source of truth for Abbie and for every AI content agent. Everything later in the guide explains or applies it. The positioning reconciles three framings that have drifted apart: the site's "Seven AI teammates running the business side of your beauty business", the strategy brief's "Your booking app waits for clients. Beauty Brain gets you found, answers for you, and works for you", and Abbie's newest "marketing app and booking software in one" ([Home](https://getbeautybrain.com/); [Strategy brief](file:///home/user/bb-marketing-hq/docs/STRATEGY-BRIEF.md)). All three share one line of thought: **booking software only waits, and Beauty Brain gets you found.** Abbie's category words are the simplest, and they fit the main audience best, because that audience already knows what booking software is. "Seven AI teammates" stays as the *how* (the explanation layer), never the headline.
+This card is the source of truth for Abbie and for every AI content agent. Everything later in the guide explains or applies it. The positioning reconciles three framings that have drifted apart: the site's "Seven AI teammates running the business side of your beauty business", the strategy brief's "Your booking app waits for clients. Beauty Brain gets you found, answers for you, and works for you", and Abbie's newest "marketing app and booking software in one" ([Home](https://getbeautybrain.com/); [Strategy brief](file:///home/user/bb-marketing-hq/docs/STRATEGY-BRIEF.md)). All three share one line of thought: **booking software only waits, and Beauty Brain gets you found.** Abbie's category words are the simplest, and they fit the main audience best, because that audience already knows what booking software is. The AI teammates are the *how*, and they should be visible in almost every piece: not as tech to learn, but as the reason she doesn't have to do the work herself (see "The AI teammates: done for you, nothing new to learn" below).
 
 | Element | Use exactly this |
 |---|---|
-| **Positioning statement (one sentence)** | For solo beauty pros who are great at their craft but tired of being hard to find and always on call, Beauty Brain is a marketing app and booking software in one: it does the weekly work of getting you found on Google and books your clients while you work, on your own Stripe or Square with no new-client fees, built by someone who owned a spa for 14 years. |
-| **Core message (short)** | Booking apps wait for clients. Beauty Brain helps them find you, then books them while you work. |
+| **Positioning statement (one sentence)** | For solo beauty pros who are great at their craft but tired of being hard to find and always on call, Beauty Brain is a marketing app and booking software in one: AI teammates that already know your business do the weekly work of getting you found on Google and book your clients while you work, so you never have to learn SEO, websites or AI. It runs on your own Stripe or Square with no new-client fees, built by someone who owned a spa for 14 years. |
+| **Core message (short)** | Booking apps wait for clients. Beauty Brain's AI teammates get you found and booked, so you don't have to learn a thing. |
+| **Done-for-you line** | "You don't need to learn another tool. You don't need to learn AI. Your teammates already know your business, and you just say yes or no from your phone." |
+| **Time vs money line** | "You can pay for marketing with your evenings, or you can hand it off." (Time is her income: every hour learning SEO or Canva is an hour not behind the chair. Let her price her own hour; never invent hours saved.) |
 | **Category line** | A marketing app and booking software in one. |
 | **Strongest true "only" line** | "Most booking apps just take the booking. Beauty Brain does the work of getting you found, every week, in the same app." (Use this in place of "the only app that helps people find you.") |
-| **Feeling we own** | **Found.** "People can find me, and I'm not doing it alone." |
-| **Before → after feeling** | **Invisible and on call → found and off the clock.** |
+| **Feeling we own** | **Found, without the homework.** "People can find me, I'm not doing it alone, and I didn't have to learn anything new." |
+| **Before → after feeling** | **Invisible, on call and behind → found, off the clock and handled.** |
 | **Proof of the guide (authority)** | "I owned a spa for 14 years." (exact wording, always) |
 | **Fairness promise** | Your clients, your Google, your Stripe or Square. No new-client fees. No contract, cancel any time. |
-| **Three message pillars** | **Found** (website with service and town pages, weekly Google post, rank tracking, review requests) · **Booked** (texts answered and booked in your voice, reminders, deposits, rebook nudges) · **Fair** (your prices, your voice, your processor, no new-client fees, cancel any time) |
+| **Four message pillars** | **Found** (website with service and town pages, weekly Google post, rank tracking, review requests) · **Booked** (texts answered and booked in your voice, reminders, deposits, rebook nudges) · **Done for you** (AI teammates that already know your services, prices and voice do the SEO, website, posts and follow-ups; nothing new to learn, you approve from your phone) · **Fair** (your prices, your voice, your processor, no new-client fees, cancel any time) |
 
 The pillar order matters. The strategy brief lists them as found / answers / fair ([Strategy brief](file:///home/user/bb-marketing-hq/docs/STRATEGY-BRIEF.md)). Abbie's instruction to lead with benefits means "answers" becomes **"booked"**: the outcome, not the mechanism. "Found" always comes first, because it is both what performed and where competitors are weakest.
 
@@ -52,6 +54,43 @@ The emotional arc follows StoryBrand. **The pro is the hero and Abbie is the gui
 | "Penalised" for clients she found herself | "My clients are mine. Nobody takes a cut." |
 
 **How to capture the feeling on camera.** Use four techniques the frameworks agree on. (1) *Sensory before/after*: show the moment, not the list. "You finish a set, peel off your gloves, and there's a new booking from someone who found you on Google." Always use the **viewer's** chair or Abbie's **past-tense** spa years, never Abbie's current clients ([Brand guide](file:///home/user/bb-marketing-hq/docs/BRAND.md)). (2) *Name the unspoken fear* with a Voss-style label: "It's not that you're bad at business. It's that you're doing six jobs alone." Labeling an emotion validates it and lowers its intensity, so it builds trust instead of poking the pain ([Shortform](https://www.shortform.com/blog/emotional-labeling/)). (3) *Identity*: she runs a real business and deserves to be found like one. Do this without the "boss babe" register pros openly hate: "I hate hate hate the boss babe shit" ([Reddit](https://www.reddit.com/r/Esthetics/comments/174p5fx/think_twice_about_using_gloss_genius/)). (4) *Translate every feature with "so that"*: weekly Google post, so that you stay in front of people nearby without posting yourself.
+
+## The AI teammates: done for you, nothing new to learn
+
+**The promise:** beauty pros don't have to learn anything new. No SEO course, no website builder, no Canva, no "how to use AI" videos. Each teammate already knows her services, prices, hours, policies and voice from setup, does its job in the background, and asks before anything goes out in her name ([Team](https://getbeautybrain.com/welcome/team); [Product truth](file:///home/user/bb-marketing-hq/docs/PRODUCT-TRUTH.md)). Her only job is to say yes or no from her phone.
+
+**Time vs money.** Her time *is* her income: she earns when she's behind the chair. Every hour spent learning SEO, fixing a website at 10 PM or making a graphic is an hour she isn't paid for. The choice isn't "pay $97 or save $97". It's "pay with your evenings, or hand it off." This is Hormozi's value equation: the same dream outcome, with effort and time cut to almost nothing. **Rule:** let her price her own hour. Never invent hours saved or money earned; if a post shows math, use her example numbers and label it an example.
+
+**How to talk about the AI.** Pros don't want to "use AI", and they distrust bots talking to their clients. Talk about teammates that know her business and do a job, and keep her in control.
+
+| Say | Not |
+|---|---|
+| "Your teammates already know your services, prices and how you text." | "Powered by cutting-edge AI." |
+| "You don't need to learn anything new. You say yes or no from your phone." | "Easy to learn", "quick tutorial", "master AI in minutes" |
+| "It does your SEO work every week." | "It ranks you #1" or "guaranteed" |
+| "Nothing goes out in your name without your OK." (Front Desk: in "Write replies for my OK" mode) | "Fully automated", "set it and forget it" |
+
+### Pain points by teammate
+
+Each teammate takes one job off her plate. Lead with the pain and the after-feeling; the teammate's name is the proof. Only LIVE features from the product truth sheet are used as proof here.
+
+| Teammate | The job it takes off her plate | The pain it solves (her words) | What she'd otherwise have to learn or do | The feeling after | Say it like this |
+|---|---|---|---|---|---|
+| **The Brain** | Keeping the whole business in her head | Juggling five systems; "doing six jobs alone" | Remember every setting, update menus in several places | "I just say it once." | "Adding a new service? Just tell it. It goes onto your booking, your website and Front Desk." |
+| **Front Desk** | Answering texts and booking | "So sorry, just seeing this!"; texts during services and after hours; clients who book whoever answers first | Reply between clients, chase confirmations, send reminders | "Off the clock, and nobody slips away." | "Your hands are busy. Your texts still get answered, in your voice, and anything personal comes straight to you." |
+| **Web & SEO** | Building a website that gets found | "I'm a great [stylist], but I'm terrible at marketing"; a booking link that Google can't find | Learn website builders, SEO, keywords, town pages | "People nearby can find me." | "A website with a page for every service and every town you serve, without you learning a thing about SEO." |
+| **Marketer** | Keeping her Google profile active | "I HATE social media"; marketing is the first thing dropped when she's busy | Remember to post on Google every week, know what to post | "I'm showing up, even on my busiest week." | "Stay in front of people nearby without posting every week yourself. It writes the Google post; you tap OK." |
+| **Reputation** | Asking for reviews | Feeling awkward asking face to face; happy clients forget by Friday | Ask every client, follow up, remember who's been asked | "My reviews keep coming without me asking." | "More Google reviews without the awkward ask. A text goes out the same day you mark the visit done." (Never "it replies to your reviews".) |
+| **Designer** | Making her look like a brand | Canva at 11 PM to post a special | Learn design, make graphics, post them | "I look as good as my work." | "Look like a brand without hiring a designer, or opening Canva at 11 PM." |
+| **Coach** | Knowing if the month is on track | "What did I do wrong?"; busy but not making more; not knowing who's overdue | Spreadsheets, tracking rebooking, guessing what to do next | "I know where I stand and what to do next." | "Know if the month is on track without opening a spreadsheet, plus the text to win back clients who are overdue." |
+
+**The rest of the client care** (deposits, forms, prep and aftercare texts, rebook nudges, days-only services) sits under Front Desk and Coach in messaging: "the follow-ups you mean to send, sent for you."
+
+**Hooks that put the teammates up front**
+- "You don't need to learn SEO. You need someone to do it for you."
+- "Stop watching AI tutorials. You're a beauty pro, not a tech person."
+- "Every job you do after your last client leaves, handed to a teammate." ([Team](https://getbeautybrain.com/welcome/team))
+- "You trained to do beautiful work. Nobody mentioned the six other jobs." ([Home](https://getbeautybrain.com/))
 
 ## Five pain points, ranked, in pros' own words
 
@@ -157,6 +196,7 @@ Every response follows one pattern: **label the feeling, answer with one verifie
 | **"GlossGenius has Reception now."** | "It does, and it answers calls and texts. It's an add-on, about $50 a month as of October. Reception answers the people who already found you. Beauty Brain also does the work of getting found, and you keep your own Stripe or Square." (Use only facts with dates, and include a fair "what they do well".) |
 | **"Will it say something wrong to my clients / sound like a robot?"** | "That's the right worry. You pick how much it answers. 'Write replies for my OK' means nothing sends until you tap Send. It uses your real prices and policies, learns how you really text, and sends anything personal or upset straight to you." |
 | **"Will it get me to the top of Google?"** | "Nobody can honestly promise that, and I won't. What you get is the work done every week: pages for your services and towns, a weekly Google post, review requests, and an honest look at where you show up." |
+| **"I don't have time to learn another tool, or AI."** | "It sounds like you've been burned by apps that turned into a second job. That's exactly the point: you don't learn it. Your teammates already know your services, prices and voice, and they do the work. You say yes or no from your phone." |
 | **"I'm not good with technology."** | "Most of the pros I talk to say that. It's 19 guided steps on your phone, and help is there if you get stuck. I register your texting number for you." |
 | **"Is it for my specialty?"** | "Lash, brow, esthetics, nails, hair, small studios. It uses your services, prices and words, so it sounds like your business, not a template." |
 | **"How fast does it work?"** | "Honest answer: texting has to be registered with the carriers, which takes a few days to two weeks, and I handle that. Getting found on Google builds week by week." |
